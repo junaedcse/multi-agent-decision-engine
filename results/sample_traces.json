@@ -1,0 +1,192 @@
+{
+  "single_agent": [
+    {
+      "claim": "CLM-00000",
+      "truth": "deny",
+      "decision": "investigate",
+      "rationale": "2 red flags"
+    },
+    {
+      "claim": "CLM-00001",
+      "truth": "approve",
+      "decision": "investigate",
+      "rationale": "2 red flags"
+    },
+    {
+      "claim": "CLM-00002",
+      "truth": "approve",
+      "decision": "approve",
+      "rationale": "1 red flags"
+    },
+    {
+      "claim": "CLM-00003",
+      "truth": "approve",
+      "decision": "approve",
+      "rationale": "1 red flags"
+    },
+    {
+      "claim": "CLM-00004",
+      "truth": "approve",
+      "decision": "approve",
+      "rationale": "1 red flags"
+    },
+    {
+      "claim": "CLM-00005",
+      "truth": "approve",
+      "decision": "approve",
+      "rationale": "1 red flags"
+    }
+  ],
+  "majority_vote": [
+    {
+      "claim": "CLM-00000",
+      "truth": "deny",
+      "decision": "approve",
+      "rationale": "votes {<Decision.DENY: 'deny'>: 1, <Decision.APPROVE: 'approve'>: 2, <Decision.INVESTIGATE: 'investigate'>: 1}"
+    },
+    {
+      "claim": "CLM-00001",
+      "truth": "approve",
+      "decision": "investigate",
+      "rationale": "votes {<Decision.APPROVE: 'approve'>: 2, <Decision.INVESTIGATE: 'investigate'>: 2}"
+    },
+    {
+      "claim": "CLM-00002",
+      "truth": "approve",
+      "decision": "approve",
+      "rationale": "votes {<Decision.APPROVE: 'approve'>: 4}"
+    },
+    {
+      "claim": "CLM-00003",
+      "truth": "approve",
+      "decision": "approve",
+      "rationale": "votes {<Decision.APPROVE: 'approve'>: 4}"
+    },
+    {
+      "claim": "CLM-00004",
+      "truth": "approve",
+      "decision": "approve",
+      "rationale": "votes {<Decision.APPROVE: 'approve'>: 4}"
+    },
+    {
+      "claim": "CLM-00005",
+      "truth": "approve",
+      "decision": "approve",
+      "rationale": "votes {<Decision.APPROVE: 'approve'>: 3, <Decision.INVESTIGATE: 'investigate'>: 1}"
+    }
+  ],
+  "debate": [
+    {
+      "claim": "CLM-00000",
+      "truth": "deny",
+      "decision": "deny",
+      "rationale": "consensus on policy rule"
+    },
+    {
+      "claim": "CLM-00001",
+      "truth": "approve",
+      "decision": "investigate",
+      "rationale": "consensus fraud p=0.54 after 2 rounds"
+    },
+    {
+      "claim": "CLM-00002",
+      "truth": "approve",
+      "decision": "approve",
+      "rationale": "consensus fraud p=0.20 after 2 rounds"
+    },
+    {
+      "claim": "CLM-00003",
+      "truth": "approve",
+      "decision": "approve",
+      "rationale": "consensus fraud p=0.20 after 2 rounds"
+    },
+    {
+      "claim": "CLM-00004",
+      "truth": "approve",
+      "decision": "approve",
+      "rationale": "consensus fraud p=0.15 after 2 rounds"
+    },
+    {
+      "claim": "CLM-00005",
+      "truth": "approve",
+      "decision": "approve",
+      "rationale": "consensus fraud p=0.29 after 2 rounds"
+    }
+  ],
+  "critic_revise": [
+    {
+      "claim": "CLM-00000",
+      "truth": "deny",
+      "decision": "deny",
+      "rationale": "revised: policy lapsed"
+    },
+    {
+      "claim": "CLM-00001",
+      "truth": "approve",
+      "decision": "investigate",
+      "rationale": "2 red flags"
+    },
+    {
+      "claim": "CLM-00002",
+      "truth": "approve",
+      "decision": "approve",
+      "rationale": "1 red flags"
+    },
+    {
+      "claim": "CLM-00003",
+      "truth": "approve",
+      "decision": "approve",
+      "rationale": "1 red flags"
+    },
+    {
+      "claim": "CLM-00004",
+      "truth": "approve",
+      "decision": "approve",
+      "rationale": "1 red flags"
+    },
+    {
+      "claim": "CLM-00005",
+      "truth": "approve",
+      "decision": "approve",
+      "rationale": "1 red flags"
+    }
+  ],
+  "supervisor": [
+    {
+      "claim": "CLM-00000",
+      "truth": "deny",
+      "decision": "deny",
+      "rationale": "policy rule: policy lapsed"
+    },
+    {
+      "claim": "CLM-00001",
+      "truth": "approve",
+      "decision": "approve",
+      "rationale": "pooled fraud p=0.48 (provider risk 0.66, priors 0; doc consistency 0.52)"
+    },
+    {
+      "claim": "CLM-00002",
+      "truth": "approve",
+      "decision": "approve",
+      "rationale": "pooled fraud p=0.04 (provider risk 0.12, priors 0; doc consistency 0.59)"
+    },
+    {
+      "claim": "CLM-00003",
+      "truth": "approve",
+      "decision": "approve",
+      "rationale": "pooled fraud p=0.04 (provider risk 0.02, priors 0; doc consistency 0.78)"
+    },
+    {
+      "claim": "CLM-00004",
+      "truth": "approve",
+      "decision": "approve",
+      "rationale": "pooled fraud p=0.02 (provider risk 0.38, priors 0; doc consistency 1.00)"
+    },
+    {
+      "claim": "CLM-00005",
+      "truth": "approve",
+      "decision": "approve",
+      "rationale": "pooled fraud p=0.16 (provider risk 0.01, priors 0; doc consistency 0.45)"
+    }
+  ]
+}

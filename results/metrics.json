@@ -1,0 +1,159 @@
+{
+  "single_agent": {
+    "accuracy": 0.6675,
+    "accuracy_ci95": [
+      0.646,
+      0.689
+    ],
+    "macro_f1": 0.42489886624896894,
+    "cost_per_claim": 0.7965,
+    "payout_leakage": 0.3074866310160428,
+    "agent_calls": 1.0,
+    "ms_per_claim": 1.105,
+    "confusion": {
+      "approve": {
+        "approve": 1181,
+        "investigate": 433,
+        "deny": 12
+      },
+      "investigate": {
+        "approve": 78,
+        "investigate": 140,
+        "deny": 16
+      },
+      "deny": {
+        "approve": 37,
+        "investigate": 89,
+        "deny": 14
+      }
+    }
+  },
+  "majority_vote": {
+    "accuracy": 0.783,
+    "accuracy_ci95": [
+      0.7635,
+      0.8005
+    ],
+    "macro_f1": 0.4818197301472839,
+    "cost_per_claim": 0.9275,
+    "payout_leakage": 0.5294117647058824,
+    "agent_calls": 4.0,
+    "ms_per_claim": 2.746,
+    "confusion": {
+      "approve": {
+        "approve": 1421,
+        "investigate": 205,
+        "deny": 0
+      },
+      "investigate": {
+        "approve": 98,
+        "investigate": 136,
+        "deny": 0
+      },
+      "deny": {
+        "approve": 100,
+        "investigate": 31,
+        "deny": 9
+      }
+    }
+  },
+  "debate": {
+    "accuracy": 0.927,
+    "accuracy_ci95": [
+      0.916,
+      0.9385
+    ],
+    "macro_f1": 0.8637251058482814,
+    "cost_per_claim": 0.272,
+    "payout_leakage": 0.19786096256684493,
+    "agent_calls": 8.0,
+    "ms_per_claim": 3.508,
+    "confusion": {
+      "approve": {
+        "approve": 1567,
+        "investigate": 59,
+        "deny": 0
+      },
+      "investigate": {
+        "approve": 71,
+        "investigate": 160,
+        "deny": 3
+      },
+      "deny": {
+        "approve": 3,
+        "investigate": 10,
+        "deny": 127
+      }
+    }
+  },
+  "critic_revise": {
+    "accuracy": 0.738,
+    "accuracy_ci95": [
+      0.7185,
+      0.7575
+    ],
+    "macro_f1": 0.6902829456631873,
+    "cost_per_claim": 0.468,
+    "payout_leakage": 0.12566844919786097,
+    "agent_calls": 3.176,
+    "ms_per_claim": 1.337,
+    "confusion": {
+      "approve": {
+        "approve": 1178,
+        "investigate": 430,
+        "deny": 18
+      },
+      "investigate": {
+        "approve": 46,
+        "investigate": 170,
+        "deny": 18
+      },
+      "deny": {
+        "approve": 1,
+        "investigate": 11,
+        "deny": 128
+      }
+    }
+  },
+  "supervisor": {
+    "accuracy": 0.9385,
+    "accuracy_ci95": [
+      0.928,
+      0.949
+    ],
+    "macro_f1": 0.8740698213989345,
+    "cost_per_claim": 0.2835,
+    "payout_leakage": 0.22192513368983957,
+    "agent_calls": 3.0,
+    "ms_per_claim": 2.682,
+    "confusion": {
+      "approve": {
+        "approve": 1599,
+        "investigate": 27,
+        "deny": 0
+      },
+      "investigate": {
+        "approve": 80,
+        "investigate": 150,
+        "deny": 4
+      },
+      "deny": {
+        "approve": 3,
+        "investigate": 9,
+        "deny": 128
+      }
+    }
+  },
+  "observable_ceiling": {
+    "accuracy": 0.9515,
+    "macro_f1": 0.892875846181866,
+    "cost_per_claim": 0.2765,
+    "payout_leakage": 0.22727272727272727
+  },
+  "dataset": {
+    "claims": 2000,
+    "approve": 1626,
+    "investigate": 234,
+    "deny": 140
+  }
+}
